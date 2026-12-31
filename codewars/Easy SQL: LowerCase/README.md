@@ -6,7 +6,7 @@ Given a demographics table in the following format:
 id\
 name\
 birthday\
-race\
+race
 
 you need to return the same table where all letters are lowercase in the race column.
 
